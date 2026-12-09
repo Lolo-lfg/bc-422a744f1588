@@ -1,0 +1,11 @@
+# {{NAME}}
+
+> {{DEFINITION SENTENCE}}
+
+## Pages
+- [Home](https://{{DOMAIN}}/)
+- [About](https://{{DOMAIN}}/about/)
+- [Blog](https://{{DOMAIN}}/blog/)
+- [Contact](https://{{DOMAIN}}/contact/)
+
+## Articles

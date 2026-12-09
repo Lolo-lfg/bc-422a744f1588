@@ -1,0 +1,34 @@
+<!--
+Hidden search facts, step 4.9 only. Never copy this file into the site.
+Block 1 goes in the head of site\index.html. Block 2 goes in the head of site\about\index.html.
+Remove every field without a confirmed value.
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://{{DOMAIN}}/#home",
+  "url": "https://{{DOMAIN}}/",
+  "name": "{{NAME}}",
+  "about": { "@id": "https://{{DOMAIN}}/#person" }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "dateCreated": "{{DATE-TIME YYYY-MM-DDThh:mm:ss+hh:mm}}",
+  "dateModified": "{{DATE-TIME YYYY-MM-DDThh:mm:ss+hh:mm}}",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://{{DOMAIN}}/#person",
+    "name": "{{NAME}}",
+    "jobTitle": "{{JOB TITLE}}",
+    "description": "{{DEFINITION SENTENCE}}",
+    "url": "https://{{DOMAIN}}/",
+    "image": "https://{{DOMAIN}}/assets/photo.jpg",
+    "knowsAbout": ["{{TOPIC 1}}", "{{TOPIC 2}}", "{{TOPIC 3}}"]
+  }
+}
+</script>

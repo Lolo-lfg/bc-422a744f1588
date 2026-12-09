@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>About {{NAME}}</title>
+<meta name="description" content="{{ABOUT PAGE DESCRIPTION}}">
+<link rel="canonical" href="https://{{DOMAIN}}/about/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About {{NAME}}">
+<meta property="og:description" content="{{ABOUT PAGE DESCRIPTION}}">
+<meta property="og:url" content="https://{{DOMAIN}}/about/">
+<meta property="og:image" content="https://{{DOMAIN}}/assets/photo.jpg">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+<a class="mark" href="/">{{NAME}}</a>
+<nav aria-label="Main"><a href="/blog/">Blog</a><a class="pill peach" href="/#contact">Contact</a></nav>
+</header>
+<main>
+<section class="wrap split start">
+<div class="text">
+<h1 class="big">About {{FIRST NAME}}.</h1>
+<p class="sub">{{JOB TITLE}}</p>
+<p>{{DEFINITION SENTENCE}}</p>
+<p>{{ABOUT PARAGRAPH 1}}</p>
+<p>{{ABOUT PARAGRAPH 2}}</p>
+<h2>Experience</h2>
+<ul class="list">
+<li>{{CV FACT 1}}</li>
+<li>{{CV FACT 2}}</li>
+<li>{{CV FACT 3}}</li>
+</ul>
+<h2>Languages</h2>
+<p>{{LANGUAGES}}</p>
+<p data-optional="cv"><a href="/assets/cv.pdf">Download the CV (PDF)</a></p>
+</div>
+<div class="side"><img class="photo p-portrait" src="/assets/photo.jpg" alt="{{NAME}}"></div>
+</section>
+</main>
+<footer class="foot wrap">
+<p>&copy; {{YEAR}} {{NAME}}</p>
+<p class="links"><a href="{{LINKEDIN LINK}}" rel="me noopener">LinkedIn</a><a href="{{INSTAGRAM LINK}}" rel="me noopener">Instagram</a><a href="{{YOUTUBE LINK}}" rel="me noopener">YouTube</a><a href="{{MEDIUM LINK}}" rel="me noopener">Medium</a></p>
+</footer>
+</body>
+</html>

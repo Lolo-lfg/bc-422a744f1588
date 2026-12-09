@@ -1,0 +1,72 @@
+<!--
+Optional Home sections. Never copy this file into the site.
+Step 2.2 uses none of them (one exception: the email, if an address is already public).
+Copy a block into site\index.html only in the step named above it, and only when confirmed
+facts or the buyer's own words fill it. Ask nothing new to fill one. Otherwise leave it out.
+Remove spare cards, rows and lines inside a block.
+Order on Home: top, about, quote, work, career, journal, contact band, FAQ.
+Extra pictures: save copies as site\assets\photo-2.jpg and photo-3.jpg.
+-->
+
+<!-- PORTRAIT. Step 4.8, with a photo from step 4.7. Put inside the div class="wrap two" of section id="about", before the div class="prose". -->
+<figure><img class="photo p-portrait" src="/assets/photo-2.jpg" alt="{{NAME}}"><figcaption>{{NAME}}, {{JOB TITLE}}</figcaption></figure>
+
+<!-- QUOTE. Step 4.8. Only a sentence the buyer really said or wrote. -->
+<section>
+<div class="wrap"><blockquote class="quote">&ldquo;{{QUOTE}}&rdquo;<cite>{{NAME}}</cite></blockquote></div>
+</section>
+
+<!-- WORK. Step 4.8. The picture comes from step 4.7. With no picture, remove the figure. -->
+<section id="work" class="alt">
+<div class="wrap">
+<p class="eyebrow">At work</p>
+<h2>{{WORK HEADLINE}}</h2>
+<p class="narrow">{{WORK SUMMARY}}</p>
+<figure class="feature"><img class="photo p-wide" src="/assets/photo-3.jpg" alt="{{PICTURE DESCRIPTION}}"><figcaption>{{PICTURE CAPTION}}</figcaption></figure>
+<h2 class="gap">How I work</h2>
+<div class="pillars"><div class="pillar"><b>{{PILLAR 1}}</b>{{PILLAR 1 TEXT}}</div><div class="pillar"><b>{{PILLAR 2}}</b>{{PILLAR 2 TEXT}}</div><div class="pillar"><b>{{PILLAR 3}}</b>{{PILLAR 3 TEXT}}</div></div>
+</div>
+</section>
+
+<!-- CAREER. Step 4.8. Only facts the buyer agreed to show. -->
+<section id="cv">
+<div class="wrap">
+<p class="eyebrow">Curriculum vitae</p>
+<h2>Career and credentials</h2>
+<div class="cv"><div><h3>Experience</h3><ul><li><strong>{{ROLE 1}}</strong><em>{{ROLE 1 WHERE AND WHEN}}</em></li><li><strong>{{ROLE 2}}</strong><em>{{ROLE 2 WHERE AND WHEN}}</em></li><li><strong>{{ROLE 3}}</strong><em>{{ROLE 3 WHERE AND WHEN}}</em></li></ul></div><div><h3>Education and certification</h3><ul><li><strong>{{QUALIFICATION 1}}</strong><em>{{QUALIFICATION 1 WHERE AND WHEN}}</em></li><li><strong>{{QUALIFICATION 2}}</strong><em>{{QUALIFICATION 2 WHERE AND WHEN}}</em></li></ul></div></div>
+</div>
+</section>
+
+<!-- JOURNAL. Step 4.8, once posts are live. Newest first, at most three. -->
+<section id="writing" class="ruled">
+<div class="wrap">
+<p class="eyebrow">From my journal</p>
+<h2>Writing</h2>
+<p class="narrow"><a href="/blog/">See all posts</a>.</p>
+<div class="cards"><a class="card" href="/blog/{{SLUG 1}}/"><div class="thumb"></div><div class="body"><h3>{{ARTICLE TITLE 1}}</h3><p>{{ARTICLE SUMMARY 1}}</p><span>Read the post</span></div></a><a class="card" href="/blog/{{SLUG 2}}/"><div class="thumb"></div><div class="body"><h3>{{ARTICLE TITLE 2}}</h3><p>{{ARTICLE SUMMARY 2}}</p><span>Read the post</span></div></a><a class="card" href="/blog/{{SLUG 3}}/"><div class="thumb"></div><div class="body"><h3>{{ARTICLE TITLE 3}}</h3><p>{{ARTICLE SUMMARY 3}}</p><span>Read the post</span></div></a></div>
+</div>
+</section>
+
+<!-- CONTACT BAND. Step 4.8, once the Contact page exists. Replaces the section id="contact" on Home, before the FAQ. -->
+<section id="contact" class="cta">
+<div class="wrap"><h2>Say hello</h2><p>{{CONTACT INTRO}}</p><a class="btn" href="/contact/">Contact me</a></div>
+</section>
+
+<!-- FAQ. Step 4.5a. One line per question, 3 to 8. -->
+<section id="faq" class="alt">
+<div class="wrap"><div class="faq">
+<p class="eyebrow">Questions</p>
+<h2>A few things people ask me</h2>
+<details open><summary>{{FAQ QUESTION 1}}</summary><p>{{FAQ ANSWER 1}}</p></details>
+<details><summary>{{FAQ QUESTION 2}}</summary><p>{{FAQ ANSWER 2}}</p></details>
+<details><summary>{{FAQ QUESTION 3}}</summary><p>{{FAQ ANSWER 3}}</p></details>
+<details><summary>{{FAQ QUESTION 4}}</summary><p>{{FAQ ANSWER 4}}</p></details>
+<details><summary>{{FAQ QUESTION 5}}</summary><p>{{FAQ ANSWER 5}}</p></details>
+</div></div>
+</section>
+
+<!-- EMAIL LINE. Step 4.8 (or 2.2 with an address already public). Put in the footer, first column, after the title line. -->
+<p class="mail"><a href="mailto:{{PUBLIC EMAIL}}">{{PUBLIC EMAIL}}</a></p>
+
+<!-- PHOTO CREDIT. Step 4.8, only if a photographer asks for one. Put in the footer, inside the div class="fbottom". -->
+<span>Photography: {{PHOTO CREDIT}}</span>

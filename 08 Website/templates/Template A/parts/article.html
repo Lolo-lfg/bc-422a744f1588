@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>{{ARTICLE TITLE}}</title>
+<meta name="description" content="{{ARTICLE SUMMARY}}">
+<link rel="canonical" href="https://{{DOMAIN}}/blog/{{SLUG}}/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ARTICLE TITLE}}">
+<meta property="og:description" content="{{ARTICLE SUMMARY}}">
+<meta property="og:url" content="https://{{DOMAIN}}/blog/{{SLUG}}/">
+<meta property="og:image" content="https://{{DOMAIN}}/assets/photo.jpg">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "{{ARTICLE TITLE}}",
+  "description": "{{ARTICLE SUMMARY}}",
+  "datePublished": "{{DATE-TIME YYYY-MM-DDThh:mm:ss+hh:mm}}",
+  "dateModified": "{{DATE-TIME YYYY-MM-DDThh:mm:ss+hh:mm}}",
+  "mainEntityOfPage": "https://{{DOMAIN}}/blog/{{SLUG}}/",
+  "image": "{{ARTICLE IMAGE LINK}}",
+  "author": { "@type": "Person", "@id": "https://{{DOMAIN}}/#person", "name": "{{NAME}}", "url": "https://{{DOMAIN}}/about/" }
+}
+</script>
+</head>
+<body>
+<header class="top">
+<a class="mark" href="/">{{NAME}}</a>
+<nav aria-label="Main"><a href="/blog/">Blog</a><a class="pill peach" href="/#contact">Contact</a></nav>
+</header>
+<main class="article">
+<p><a class="back" href="/blog/">&larr; All articles</a></p>
+<h1>{{ARTICLE TITLE}}</h1>
+<p class="meta">By {{NAME}} &middot; <time datetime="{{DATE YYYY-MM-DD}}">{{DATE IN WORDS}}</time></p>
+<div class="cover"></div>
+<p class="lede">{{SHORT ANSWER}}</p>
+<h2>{{HEADING 1}}</h2>
+<p>{{SECTION TEXT 1}}</p>
+<blockquote>{{LINE IN THE BUYER'S OWN WORDS}}</blockquote>
+<h2>{{HEADING 2}}</h2>
+<p>{{SECTION TEXT 2}}</p>
+<h2>Common questions</h2>
+<h3>{{FAQ QUESTION 1}}</h3>
+<p>{{FAQ ANSWER 1}}</p>
+<h3>{{FAQ QUESTION 2}}</h3>
+<p>{{FAQ ANSWER 2}}</p>
+<h3>{{FAQ QUESTION 3}}</h3>
+<p>{{FAQ ANSWER 3}}</p>
+<div class="follow"><p><a class="pill solid" href="{{CALL TO ACTION LINK}}">{{CALL TO ACTION TEXT}}</a></p></div>
+</main>
+<footer class="foot wrap">
+<p>&copy; {{YEAR}} {{NAME}}</p>
+<p class="links"><a href="{{LINKEDIN LINK}}" rel="me noopener">LinkedIn</a><a href="{{INSTAGRAM LINK}}" rel="me noopener">Instagram</a><a href="{{YOUTUBE LINK}}" rel="me noopener">YouTube</a><a href="{{MEDIUM LINK}}" rel="me noopener">Medium</a></p>
+</footer>
+</body>
+</html>

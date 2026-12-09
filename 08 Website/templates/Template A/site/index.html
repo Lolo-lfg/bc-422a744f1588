@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>{{NAME}} | {{JOB TITLE}}</title>
+<meta name="description" content="{{DEFINITION SENTENCE}}">
+<link rel="canonical" href="https://{{DOMAIN}}/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{NAME}} | {{JOB TITLE}}">
+<meta property="og:description" content="{{DEFINITION SENTENCE}}">
+<meta property="og:url" content="https://{{DOMAIN}}/">
+<meta property="og:image" content="https://{{DOMAIN}}/assets/photo.jpg">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+<!-- OPENING style -->
+<style>
+#opening{display:none}
+#opening.on{display:flex;position:fixed;inset:0;z-index:100;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity .4s}
+#opening.out{opacity:0;pointer-events:none}
+#opening.named .o-count,#opening .o-name{display:none}
+#opening.named .o-name{display:block}
+#opening i{display:block;height:1px;margin:18px auto}
+#opening small{display:block;text-transform:uppercase}
+@keyframes o-drop{from{opacity:0;transform:translateY(-22px)}to{opacity:1;transform:none}}
+#opening.on{background:var(--bg);color:var(--ink);font-family:var(--head)}
+#opening b{display:block;font-weight:300;font-size:clamp(44px,6vw,76px);font-variant-numeric:tabular-nums}
+#opening .o-count i{width:220px;background:var(--line)}
+#opening .o-count span{display:block;height:1px;width:0;background:var(--terra)}
+#opening p{font-size:clamp(34px,5.6vw,76px);font-weight:300;letter-spacing:-.02em;line-height:1.1}
+#opening p span{display:inline-block;animation:o-drop .45s both}
+#opening p span:first-child{font-weight:500}
+#opening .o-name>i{width:40px;background:var(--terra)}
+#opening small{font-size:13px;letter-spacing:.3em;color:var(--muted)}
+</style>
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@type": "WebSite", "name": "{{NAME}}", "url": "https://{{DOMAIN}}/" }
+</script>
+</head>
+<body>
+<!-- OPENING: count 0 to 100, then name and title. Hidden unless the script switches it on. -->
+<div id="opening" aria-hidden="true"><div class="o-count"><b>0</b><i><span></span></i></div><div class="o-name"><p>{{NAME}}</p><i></i><small>{{JOB TITLE}}</small></div></div>
+<script>
+(function(){try{if(matchMedia('(prefers-reduced-motion: reduce)').matches||sessionStorage.getItem('opening'))return;sessionStorage.setItem('opening','1')}catch(e){return}
+var o=document.getElementById('opening'),n=o.querySelector('b'),l=o.querySelector('span'),s;
+var p=o.querySelector('p'),w=p.textContent.trim().split(' ');p.textContent='';w.forEach(function(t,i){var e=document.createElement('span');e.textContent=t;e.style.animationDelay=(i*.12)+'s';p.append(e,' ')});
+o.className='on';setTimeout(function(){o.remove()},2300);
+requestAnimationFrame(function step(t){s=s||t;var c=Math.min(100,Math.floor((t-s)/10));n.textContent=c;l.style.width=c+'%';if(c<100)requestAnimationFrame(step);else{o.className='on named';setTimeout(function(){o.className='on named out'},800)}})})();
+</script>
+<!-- END OPENING -->
+<section class="hero">
+<img class="photo p-hero" src="/assets/photo.jpg" alt="{{NAME}}">
+<div class="fade"></div>
+<header class="top on-dark">
+<a class="mark" href="/">{{NAME}}</a>
+<nav aria-label="Main"><a href="/blog/">Blog</a><a class="pill peach" href="/#contact">Contact</a></nav>
+</header>
+<div class="hero-body wrap">
+<h1><span class="eye">{{NAME}} | {{JOB TITLE}}</span>
+<span class="l1">{{NAME FIRST LINE}}</span>
+<span class="l2">{{NAME SECOND LINE}}</span></h1>
+<p>{{DEFINITION SENTENCE}}</p>
+</div>
+</section>
+<main>
+<section id="about" class="wrap split">
+<div class="text">
+<h2 class="big">I&rsquo;m {{FIRST NAME}}.</h2>
+<p class="sub">{{JOB TITLE}}</p>
+<p>{{LOCATION LINE}}</p>
+<p>{{FACT 1}}</p>
+<p>{{FACT 2}}</p>
+<p>{{FACT 3}}</p>
+</div>
+</section>
+<section id="contact" class="contact">
+<div class="wrap">
+<h2>Find me.</h2>
+<p class="links"><a href="{{LINKEDIN LINK}}" rel="me noopener">LinkedIn</a><a href="{{INSTAGRAM LINK}}" rel="me noopener">Instagram</a><a href="{{YOUTUBE LINK}}" rel="me noopener">YouTube</a><a href="{{MEDIUM LINK}}" rel="me noopener">Medium</a></p>
+</div>
+</section>
+</main>
+<footer class="foot wrap">
+<p>&copy; {{YEAR}} {{NAME}}</p>
+<p class="links"><a href="{{LINKEDIN LINK}}" rel="me noopener">LinkedIn</a><a href="{{INSTAGRAM LINK}}" rel="me noopener">Instagram</a><a href="{{YOUTUBE LINK}}" rel="me noopener">YouTube</a><a href="{{MEDIUM LINK}}" rel="me noopener">Medium</a></p>
+</footer>
+</body>
+</html>

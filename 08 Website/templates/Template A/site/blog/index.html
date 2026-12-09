@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Blog | {{NAME}}</title>
+<meta name="description" content="{{BLOG PAGE DESCRIPTION}}">
+<link rel="canonical" href="https://{{DOMAIN}}/blog/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Blog | {{NAME}}">
+<meta property="og:description" content="{{BLOG PAGE DESCRIPTION}}">
+<meta property="og:url" content="https://{{DOMAIN}}/blog/">
+<meta property="og:image" content="https://{{DOMAIN}}/assets/photo.jpg">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+<a class="mark" href="/">{{NAME}}</a>
+<nav aria-label="Main"><a href="/blog/">Blog</a><a class="pill peach" href="/#contact">Contact</a></nav>
+</header>
+<main class="wrap">
+<div class="pagehead"><p class="label accent">Writing</p><h1>Blog</h1><p>{{BLOG INTRO}}</p></div>
+<div class="listing">
+<p id="no-posts">No articles yet.</p>
+<div id="posts" class="cards">
+</div>
+</div>
+</main>
+<footer class="foot wrap">
+<p>&copy; {{YEAR}} {{NAME}}</p>
+<p class="links"><a href="{{LINKEDIN LINK}}" rel="me noopener">LinkedIn</a><a href="{{INSTAGRAM LINK}}" rel="me noopener">Instagram</a><a href="{{YOUTUBE LINK}}" rel="me noopener">YouTube</a><a href="{{MEDIUM LINK}}" rel="me noopener">Medium</a></p>
+</footer>
+</body>
+</html>
